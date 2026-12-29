@@ -2,6 +2,14 @@
 
 A luxurious Full Site Editing (FSE) block theme crafted for hotels and boutique stays, by **Nour El Houda Bouajila**.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Theme preview render from the theme templates, patterns and styles. Photo placeholders stand in for the demo images, which are not included in this repository.
+
 ## Design
 
 Deep navy ink + champagne gold, Playfair Display serif headings with Inter body text, generous whitespace, and a prominent "Book Your Stay" call to action.
